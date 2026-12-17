@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 720" fill="none">
+  <defs><linearGradient id="p" x1="30" y1="30" x2="620" y2="690" gradientUnits="userSpaceOnUse"><stop stop-color="#292A23"/><stop offset="1" stop-color="#11120F"/></linearGradient><pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#fff" stroke-opacity=".04"/></pattern></defs>
+  <rect x="10" y="10" width="640" height="700" rx="26" fill="url(#p)"/><rect x="10" y="10" width="640" height="700" rx="26" fill="url(#d)"/>
+  <circle cx="330" cy="285" r="96" stroke="#D7B66F" stroke-opacity=".52" stroke-width="2"/><circle cx="330" cy="285" r="73" stroke="#D7B66F" stroke-opacity=".2"/>
+  <path d="M330 229v112m-56-56h112" stroke="#D7B66F" stroke-opacity=".58" stroke-width="2" stroke-linecap="round"/>
+  <path d="M180 515c20-73 78-113 150-113s130 40 150 113" stroke="#D7B66F" stroke-opacity=".44" stroke-width="2"/>
+  <rect x="118" y="566" width="424" height="66" rx="10" fill="#D7B66F" fill-opacity=".08" stroke="#D7B66F" stroke-opacity=".24"/>
+  <text x="330" y="594" text-anchor="middle" fill="#E5D4AF" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">PHOTO DE JUDE GBEGODO</text>
+  <text x="330" y="615" text-anchor="middle" fill="#A9A99E" font-family="Arial,sans-serif" font-size="10">à ajouter dans assets/images</text>
+  <rect x="10.5" y="10.5" width="639" height="699" rx="25.5" stroke="#D7B66F" stroke-opacity=".3"/>
+</svg>
